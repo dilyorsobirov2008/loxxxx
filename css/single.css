@@ -1,0 +1,168 @@
+/* Umumiy sahifa sozlamalari */
+body {
+    background-color: #f4f7fe;
+    margin: 0;
+    padding: 40px 0;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    color: #334155;
+}
+
+/* Markazlovchi asosiy konteyner */
+.main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+    width: 100%;
+}
+
+/* --- YANGILASH FORMASI (O'zgartirilmadi, lekin tekislash uchun kenglik berildi) --- */
+.formInputs {
+    width: 90%;
+    max-width: 480px;
+    background: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-sizing: border-box;
+}
+
+.formInputs h1 {
+    margin: 0 0 10px;
+    font-size: 24px;
+    text-align: center;
+    color: #1e293b;
+    font-weight: 700;
+}
+
+.formInputs input {
+    padding: 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    font-size: 15px;
+    outline-color: #6366f1;
+    transition: 0.3s;
+}
+
+.updateBtn {
+    background: #6366f1;
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.updateBtn:hover { background: #4f46e5; }
+
+/* --- MAHSULOT KARTASI (Yangi va chiroyli format) --- */
+.product-card {
+    width: 90%;
+    max-width: 480px; /* Forma bilan bir xil kenglik */
+    background: #ffffff;
+    border-radius: 28px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Rasm uchun maxsus konteyner */
+.img-container {
+    position: relative;
+    width: 100%;
+    background: #f8fafc; /* Rasm orqasidagi yumshoq fon */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.singleImg {
+    width: 100%;
+    max-height: 320px;
+    border-radius: 18px;
+    object-fit: contain; /* Rasmni asl holatini buzmaydi */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.04);
+}
+
+/* Ikonkalar (Rasm ustidagi tugmalar) */
+.action-icons {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.icon-box {
+    background: #ffffff;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    cursor: pointer;
+    color: #64748b;
+    transition: 0.2s;
+}
+
+.icon-box:hover {
+    background: #f1f5f9;
+    color: #6366f1;
+    transform: scale(1.05);
+}
+
+.icon-box.delete:hover { color: #ef4444; }
+
+/* Mahsulot ma'lumotlari bo'limi */
+.singlebody {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.singleTitle {
+    font-size: 22px;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0;
+    line-height: 1.2;
+}
+
+/* TAVSIF (Description) CSS */
+.singleDesc {
+    font-size: 15px;
+    color: #64748b;
+    line-height: 1.7; /* Qatorlar oralig'i o'qishga qulay bo'lishi uchun */
+    margin: 5px 0 15px 0;
+    font-weight: 400;
+}
+
+/* NARX (Price Tag) */
+.singlePrice {
+    align-self: flex-start;
+    background: #eef2ff;
+    color: #4f46e5;
+    padding: 10px 20px;
+    border-radius: 14px;
+    font-weight: 800;
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+    border: 1px solid rgba(79, 70, 229, 0.1);
+}
